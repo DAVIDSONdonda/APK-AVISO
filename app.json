@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "BOT Accessibility",
+    "slug": "bot-accessibility-apk",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.onlyfaucet.accessibilitybot",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#0f172a"
+      },
+      "permissions": [
+        "INTERNET",
+        "VIBRATE"
+      ]
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
