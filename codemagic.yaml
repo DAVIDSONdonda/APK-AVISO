@@ -7,18 +7,18 @@ workflows:
       node: 20.19.4
       java: 17
     scripts:
-- name: Install dependencies
+      - name: Install dependencies
         script: npm install
-- name: Generate native Android project
+      - name: Generate native Android project
         script: npx expo prebuild --platform android --non-interactive
-- name: Build debug APK
+      - name: Build debug APK
         script: cd android && ./gradlew assembleRelease
     artifacts:
-- android/app/build/outputs/apk/release/*.apk
+      - android/app/build/outputs/apk/release/*.apk
     publishing:
       email:
         recipients:
-- mandresylova122@gmail.com
+          - mandresylova122@gmail.com
         notify:
           success: true
           failure: true
